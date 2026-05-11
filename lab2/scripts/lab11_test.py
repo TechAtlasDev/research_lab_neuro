@@ -12,12 +12,12 @@ def run_visualization():
     # 1. Configuración del Cerebro
     brain = Brain()
     brain.enable_standard_laws()
-    
+
     # Crear una estructura inicial: Pequeño mundo con algunas neuronas
     num_neurons = 30
     for i in range(num_neurons):
         brain.add_neuron(f"N{i}")
-    
+
     # Conexiones iniciales aleatorias para tener algo que mostrar
     neuron_ids = list(brain.nodes.keys())
     for _ in range(25):
@@ -92,7 +92,7 @@ def run_visualization():
         ax.axis("off")
 
     # Crear la animación
-    ani = animation.FuncAnimation(fig, update, frames=200, interval=50, repeat=False)
+    ani = animation.FuncAnimation(fig, update, frames=500, interval=50, repeat=False)
     
     console.print("[bold green]Iniciando simulación animada...[/bold green]")
     console.print("[yellow]Cierra la ventana de la gráfica para terminar.[/yellow]")
