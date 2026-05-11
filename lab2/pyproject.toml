@@ -5,6 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "matplotlib>=3.10.9",
+    "networkx>=3.6.1",
     "pyhoox>=2.1.0",
     "rich>=15.0.0",
 ]
